@@ -42,3 +42,11 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Backend
+techlocker-backend/.env
+techlocker-backend/uploads/
+techlocker-backend/node_modules/
+
+# Videos (too large for GitHub)
+src/assets/*.mp4

@@ -13,7 +13,7 @@ export interface Gear {
 
 @Injectable({ providedIn: 'root' })
 export class GearService {
-  private apiUrl = 'https://techlocker-backend.onrender.com/api/gear';
+  private apiUrl = 'http://localhost:3000/api/gear';
 
   constructor(private http: HttpClient) {}
 
